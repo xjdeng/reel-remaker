@@ -1,0 +1,16 @@
+{
+  "default_character": "my-character",
+  "characters": {
+    "my-character": {
+      "reference_image": "characters/my-character.jpg",
+      "soul_id": null,
+      "notes": ""
+    }
+  },
+  "max_credits_per_job": null,
+  "allow_snapinsta": false,
+  "instagram_profile": null,
+  "preferred_video_model": "auto",
+  "resolution": "720p",
+  "dialogue_language": null
+}
