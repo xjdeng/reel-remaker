@@ -1,0 +1,16 @@
+reel-remaker.local.json
+characters/
+jobs/
+.venv/
+.reel-instagram/
+.env
+*.env
+*.pem
+*.key
+*credentials*.json
+*token*.json
+__pycache__/
+.pytest_cache/
+.DS_Store
+.agents/skills/reel-remaker/
+.claude/skills/reel-remaker/
